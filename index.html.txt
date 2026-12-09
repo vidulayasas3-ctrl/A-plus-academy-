@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Alex Carter — Frontend Developer, Web Designer & Programmer">
+  <title>Alex Carter | Frontend Developer Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ Navigation Bar ============ -->
+  <header class="navbar" id="navbar">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="nav-logo">Alex<span>.</span>Dev</a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Dark / Light mode toggle -->
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark and light mode">
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+
+        <!-- Mobile hamburger -->
+        <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ Hero Section ============ -->
+    <section class="hero section" id="home">
+      <!-- Animated background elements -->
+      <div class="hero-blobs" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+      </div>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <p class="hero-hello">👋 Welcome to my portfolio</p>
+          <h1 class="hero-title">Hi, I'm <span class="gradient-text">Alex Carter</span></h1>
+          <h2 class="hero-subtitle">
+            <span id="typing-text"></span><span class="typing-caret" aria-hidden="true">|</span>
+          </h2>
+          <p class="hero-desc">
+            Passionate frontend developer with 5+ years of experience building fast,
+            accessible, and beautiful web experiences. I turn complex problems into
+            elegant, pixel-perfect interfaces that users love.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="#" class="btn btn-outline" id="download-cv" download>Download CV</a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.2.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12a12 12 0 1 0-13.88 11.85v-8.38H5.62V12h4.5V9.36c0-4.44 2.65-6.9 6.7-6.9 1.94 0 3.97.35 3.97.35v4.36h-2.24c-2.2 0-2.88 1.36-2.88 2.77V12h4.9l-.78 3.47h-4.12v8.38A12 12 0 0 0 24 12z"/></svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.21.96.47 1.38.89.42.42.68.82.89 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.21.56-.47.96-.89 1.38-.42.42-.82.68-1.38.89-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.89c-.42-.42-.68-.82-.89-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.21-.56.47-.96.89-1.38.42-.42.82-.68 1.38-.89.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.24a3.24 3.24 0 1 1 0-6.48 3.24 3.24 0 0 1 0 6.48zM16.96 5.84a1.17 1.17 0 1 1-2.34 0 1.17 1.17 0 0 1 2.34 0z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image reveal">
+          <div class="avatar-ring">
+            <!-- Placeholder avatar — replace with your own photo -->
+            <div class="avatar" role="img" aria-label="Portrait of Alex Carter">
+              <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="avg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#6d5cff"/><stop offset="1" stop-color="#22d3ee"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="100" cy="78" r="34" fill="url(#avg)" opacity="0.9"/>
+                <path d="M40 170c0-34 27-56 60-56s60 22 60 56" fill="url(#avg)" opacity="0.9"/>
+                <text x="100" y="192" text-anchor="middle" fill="currentColor" font-family="Poppins, sans-serif" font-size="11" opacity="0.55">YOUR PHOTO</text>
+              </svg>
+            </div>
+            <div class="avatar-badge glass">Open to Work</div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down" aria-label="Scroll down to About section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ About Me Section ============ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">Get to know me</p>
+          <h2>About <span class="gradient-text">Me</span></h2>
+        </div>
+
+        <div class="about-container">
+          <div class="about-image reveal">
+            <img src="https://picsum.photos/seed/developer-about/560/640" alt="Alex Carter working at a desk" loading="lazy">
+          </div>
+
+          <div class="about-content reveal">
+            <h3>Frontend Developer & UI enthusiast based in Colombo</h3>
+            <p>
+              I'm a self-driven developer who fell in love with the web the first time
+              I inspected a page's source code. Since then I've spent years mastering
+              the craft of building interfaces that are fast, accessible, and delightful.
+            </p>
+            <p>
+              With a degree in Computer Science and hands-on experience at startups and
+              agencies, I bridge the gap between design and engineering — turning
+              ambitious ideas into production-ready products.
+            </p>
+            <ul class="about-list">
+              <li><strong>🎓 Education:</strong> BSc (Hons) Computer Science — University of Colombo (2017–2021)</li>
+              <li><strong>💼 Background:</strong> 5+ years across startups & creative agencies</li>
+              <li><strong>🎯 Goal:</strong> Become a lead engineer crafting products used by millions</li>
+              <li><strong>📍 Location:</strong> Colombo, Sri Lanka · Available remotely</li>
+            </ul>
+
+            <div class="stats">
+              <div class="stat glass">
+                <span class="stat-number" data-target="5">0</span>+
+                <p>Years of Experience</p>
+              </div>
+              <div class="stat glass">
+                <span class="stat-number" data-target="60">0</span>+
+                <p>Completed Projects</p>
+              </div>
+              <div class="stat glass">
+                <span class="stat-number" data-target="40">0</span>+
+                <p>Happy Clients</p>
+              </div>
+              <div class="stat glass">
+                <span class="stat-number" data-target="15">0</span>+
+                <p>Technologies Used</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Skills Section ============ -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">What I work with</p>
+          <h2>My <span class="gradient-text">Skills</span></h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Each skill: icon badge + name + animated progress bar -->
+          <div class="skill-card glass reveal">
+            <div class="skill-head"><span class="skill-badge b-html">H5</span> HTML5 <em>95%</em></div>
+            <div class="progress"><div class="progress-fill" data-progress="95"></div></div>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-head"><span class="skill-badge b-css">C3</span> CSS3 <em>92%</em></div>
+            <div class="progress"><div class="progress-fill" data-progress="92"></div></div>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-head"><span class="skill-badge b-js">JS</span> JavaScript <em>90%</em></div>
+            <div class="progress"><div class="progress-fill" data-progress="90"></div></div>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-head"><span class="skill-badge b-react">Re</span> React.js <em>85%</em></div>
+            <div class="progress"><div class="progress-fill" data-progress="85"></div></div>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-head"><span class="skill-badge b-bs">Bs</span> Bootstrap <em>88%</em></div>
+            <div class="progress"><div class="progress-fill" data-progress="88"></div></div>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-head"><span class="skill-badge b-tw">Tw</span> Tailwind CSS <em>90%</em></div>
+            <div class="progress"><div class="progress-fill" data-progress="90"></div></div>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-head"><span class="skill-badge b-node">No</span> Node.js <em>75%</em></div>
+            <div class="progress"><div class="progress-fill" data-progress="75"></div></div>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-head"><span class="skill-badge b-py">Py</span> Python <em>70%</em></div>
+            <div class="progress"><div class="progress-fill" data-progress="70"></div></div>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-head"><span class="skill-badge b-git">Gt</span> Git &amp; GitHub <em>93%</em></div>
+            <div class="progress"><div class="progress-fill" data-progress="93"></div></div>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-head"><span class="skill-badge b-ui">Ux</span> UI/UX Design <em>80%</em></div>
+            <div class="progress"><div class="progress-fill" data-progress="80"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Projects Section ============ -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">My recent work</p>
+          <h2>Featured <span class="gradient-text">Projects</span></h2>
+        </div>
+
+        <!-- Category filters -->
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="webdesign">Web Design</button>
+          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="javascript">JavaScript</button>
+          <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project cards: change screenshots in src, titles, descriptions and links -->
+          <article class="project-card reveal" data-category="fullstack">
+            <div class="project-thumb">
+              <img src="https://picsum.photos/seed/ecommerce-app/800/500" alt="ShopSphere e-commerce dashboard" loading="lazy">
+              <div class="project-overlay">
+                <a href="https://example.com" target="_blank" rel="noopener" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-small btn-outline">GitHub Code</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>ShopSphere</h3>
+              <p>Full-featured e-commerce platform with cart, checkout, Stripe payments and an admin analytics dashboard.</p>
+              <div class="project-tags"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="javascript frontend">
+            <div class="project-thumb">
+              <img src="https://picsum.photos/seed/weather-app/800/500" alt="SkyCast weather application" loading="lazy">
+              <div class="project-overlay">
+                <a href="https://example.com" target="_blank" rel="noopener" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-small btn-outline">GitHub Code</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>SkyCast</h3>
+              <p>Real-time weather app with geolocation, 7-day forecasts, animated weather icons and offline support.</p>
+              <div class="project-tags"><span>JavaScript</span><span>OpenWeather API</span><span>PWA</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="webdesign">
+            <div class="project-thumb">
+              <img src="https://picsum.photos/seed/creative-agency/800/500" alt="PixelForge agency landing page" loading="lazy">
+              <div class="project-overlay">
+                <a href="https://example.com" target="_blank" rel="noopener" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-small btn-outline">GitHub Code</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>PixelForge Agency</h3>
+              <p>Award-style creative agency site with scroll-driven storytelling, smooth GSAP-free animations and bold typography.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>Figma → Code</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="frontend">
+            <div class="project-thumb">
+              <img src="https://picsum.photos/seed/dashboard-ui/800/500" alt="Nimbus admin dashboard" loading="lazy">
+              <div class="project-overlay">
+                <a href="https://example.com" target="_blank" rel="noopener" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-small btn-outline">GitHub Code</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Nimbus Dashboard</h3>
+              <p>Analytics dashboard with dark/light themes, interactive charts, drag-and-drop widgets and role-based views.</p>
+              <div class="project-tags"><span>React</span><span>Chart.js</span><span>REST API</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="javascript">
+            <div class="project-thumb">
+              <img src="https://picsum.photos/seed/task-manager/800/500" alt="TaskFlow kanban board" loading="lazy">
+              <div class="project-overlay">
+                <a href="https://example.com" target="_blank" rel="noopener" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-small btn-outline">GitHub Code</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>TaskFlow</h3>
+              <p>Kanban task manager with drag &amp; drop, localStorage persistence, keyboard shortcuts and due-date reminders.</p>
+              <div class="project-tags"><span>Vanilla JS</span><span>HTML5</span><span>CSS Grid</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="fullstack webdesign">
+            <div class="project-thumb">
+              <img src="https://picsum.photos/seed/blog-platform/800/500" alt="Inkwell blog platform" loading="lazy">
+              <div class="project-overlay">
+                <a href="https://example.com" target="_blank" rel="noopener" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-small btn-outline">GitHub Code</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Inkwell Blog</h3>
+              <p>Markdown-powered blogging platform with SEO tooling, commenting, newsletter subscriptions and an admin CMS.</p>
+              <div class="project-tags"><span>Next.js</span><span>PostgreSQL</span><span>Tailwind</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Services Section ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">What I offer</p>
+          <h2>My <span class="gradient-text">Services</span></h2>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card glass reveal">
+            <div class="service-icon">🖥️</div>
+            <h3>Website Development</h3>
+            <p>End-to-end development of fast, secure and scalable websites built with modern best practices.</p>
+          </div>
+          <div class="service-card glass reveal">
+            <div class="service-icon">📱</div>
+            <h3>Responsive Web Design</h3>
+            <p>Pixel-perfect layouts that look and work flawlessly on every device, from phones to 4K monitors.</p>
+          </div>
+          <div class="service-card glass reveal">
+            <div class="service-icon">⚛️</div>
+            <h3>Frontend Development</h3>
+            <p>Interactive, state-driven interfaces with React or vanilla JavaScript — clean code, great performance.</p>
+          </div>
+          <div class="service-card glass reveal">
+            <div class="service-icon">🎨</div>
+            <h3>UI/UX Design</h3>
+            <p>User-centered design from wireframes to polished prototypes in Figma, focused on conversion.</p>
+          </div>
+          <div class="service-card glass reveal">
+            <div class="service-icon">🛠️</div>
+            <h3>Website Maintenance</h3>
+            <p>Updates, security patches, performance audits and backups to keep your site healthy 24/7.</p>
+          </div>
+          <div class="service-card glass reveal">
+            <div class="service-icon">🚀</div>
+            <h3>Landing Page Design</h3>
+            <p>High-converting landing pages engineered for speed, SEO and a compelling call-to-action.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Experience & Education Timeline ============ -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">My journey</p>
+          <h2>Experience &amp; <span class="gradient-text">Education</span></h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <span class="timeline-date">2023 — Present</span>
+            <h3>Senior Frontend Developer · TechNova Labs</h3>
+            <p>Leading a team of 4 developers; rebuilt the core SaaS UI, cutting load times by 45% and lifting user retention by 18%.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <span class="timeline-date">2021 — 2023</span>
+            <h3>Frontend Developer · Creative Studio Nine</h3>
+            <p>Shipped 25+ marketing sites and web apps for clients in fintech, health and e-commerce. Introduced a component library adopted studio-wide.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <span class="timeline-date">2020 — 2021</span>
+            <h3>Web Development Intern · CloudPeak</h3>
+            <p>Built internal tooling with JavaScript and Node.js; automated reporting workflows saving the team ~10 hours a week.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <span class="timeline-date">2017 — 2021</span>
+            <h3>BSc (Hons) Computer Science · University of Colombo</h3>
+            <p>Graduated with First Class Honours. Specialized in web technologies, databases and human-computer interaction.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <span class="timeline-date">2022</span>
+            <h3>Meta Front-End Developer Professional Certificate</h3>
+            <p>Advanced React patterns, testing, and UX principles — verified professional certification.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <span class="timeline-date">2021</span>
+            <h3>🏆 Best UI Design — CodeFest National Hackathon</h3>
+            <p>Achievement: led a 3-person team to 1st place among 120 teams for an accessible fintech interface.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Contact Section ============ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">Let's work together</p>
+          <h2>Get In <span class="gradient-text">Touch</span></h2>
+        </div>
+
+        <div class="contact-container">
+          <div class="contact-info reveal">
+            <h3>Have a project in mind?</h3>
+            <p>
+              I'm currently available for freelance work and open to full-time opportunities.
+              Fill out the form and I'll get back to you within 24 hours.
+            </p>
+            <div class="contact-item">
+              <span class="contact-icon">✉️</span>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:hello@alexcarter.dev">hello@alexcarter.dev</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div>
+                <h4>Location</h4>
+                <p>Colombo, Sri Lanka — working worldwide 🌍</p>
+              </div>
+            </div>
+            <div class="contact-note glass">
+              <strong>Note:</strong> this form validates your input in the browser and shows a
+              success message. To actually deliver emails you need a backend or a service such as
+              Formspree, EmailJS or a custom API — hook it up in <code>script.js</code> where marked.
+            </div>
+          </div>
+
+          <form class="contact-form glass reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                <small class="error-msg"></small>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                <small class="error-msg"></small>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project inquiry" required>
+              <small class="error-msg"></small>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+              <small class="error-msg"></small>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">Alex<span>.</span>Dev</a>
+        <p>Crafting fast, beautiful and accessible web experiences.</p>
+        <div class="hero-socials">
+          <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.2.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12a12 12 0 1 0-13.88 11.85v-8.38H5.62V12h4.5V9.36c0-4.44 2.65-6.9 6.7-6.9 1.94 0 3.97.35 3.97.35v4.36h-2.24c-2.2 0-2.88 1.36-2.88 2.77V12h4.9l-.78 3.47h-4.12v8.38A12 12 0 0 0 24 12z"/></svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.21.96.47 1.38.89.42.42.68.82.89 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.21.56-.47.96-.89 1.38-.42.42-.82.68-1.38.89-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.89c-.42-.42-.68-.82-.89-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.21-.56.47-.96.89-1.38.42-.42.82-.68 1.38-.89.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.24a3.24 3.24 0 1 1 0-6.48 3.24 3.24 0 0 1 0 6.48zM16.96 5.84a1.17 1.17 0 1 1-2.34 0 1.17 1.17 0 0 1 2.34 0z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Alex Carter. All rights reserved. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
